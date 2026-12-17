@@ -133,6 +133,13 @@ export default function PrivacyPolicy({
               <li key={i}>{item}</li>
             ))}
           </ul>
+
+          <h3>{s.appleFrameworks.iCloudBackup.heading}</h3>
+          <ul>
+            {s.appleFrameworks.iCloudBackup.items.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
         </section>
 
         <section>

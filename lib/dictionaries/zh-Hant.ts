@@ -11,12 +11,12 @@ const zhHant: Dictionary = {
     titleLine1: "把時間",
     titleLine2: "還給生活",
     subtitle:
-      "透過 Apple 螢幕使用時間,幫 App 設定限額、休息、時間表和地理圍欄。不用註冊帳號,沒有廣告,資料只留在你的裝置上。",
+      "透過 Apple 螢幕使用時間,幫 App 設定限額、休息、時間表和地理圍欄。不用註冊帳號,沒有廣告,你的資料不會到我們手上。",
     exploreFeatures: "看看功能",
     comingSoon: "在 App Store 下載",
     trustNote: "免費 • 私密 • 無需帳號",
-    badgePrivateTitle: "100% 私密",
-    badgePrivateSub: "資料只存本機",
+    badgePrivateTitle: "重視隱私",
+    badgePrivateSub: "我們看不到你的資料",
     badgeBreaksTitle: "休息模式",
     badgeBreaksSub: "用久了就休息一下",
     screenshotAlt: "TimeBack 規則頁面:今日用量、每日限額與休息模式",
@@ -27,6 +27,13 @@ const zhHant: Dictionary = {
     titlePart1: "貼近日常的",
     titleHighlight: "螢幕時間管理",
     subtitle: "上課、上班、睡前,或人在辦公室、圖書館時,TimeBack 照你定的規則擋下讓你分心的 App,不必交出個人資料。",
+    upcoming: {
+      badge: "即將推出",
+      title: "設定一次,走到哪裡的圖書館都生效",
+      description:
+        "加入「圖書館」圍欄,選好要封鎖的 App,只需設定這一次。無論你在哪個國家、哪座城市,TimeBack 都會透過 Apple 地圖找到你附近的圖書館,不必一間一間加入。到館停留後 App 會被封鎖,離開後自動恢復。",
+      note: "涵蓋範圍取決於 Apple 地圖,不想要的圖書館可以個別關閉。需要「永遠」定位權限;到了新的地方,要連上網路才能找到那裡的圖書館。",
+    },
     items: [
       {
         title: "每日限額",
@@ -203,14 +210,14 @@ const zhHant: Dictionary = {
   },
   privacy: {
     eyebrow: "隱私優先",
-    titlePart1: "100% 私密。",
-    titleHighlight: "資料零上傳。",
+    titlePart1: "我們沒有伺服器。",
+    titleHighlight: "你的資料不會到我們手上。",
     ever: "一直如此。",
     trustBadge: "免費、無廣告、不使用第三方 SDK。",
     items: [
       {
-        title: "只存在本機",
-        description: "規則、設定和封鎖畫面文字都只存在你的裝置上,密碼放在系統鑰匙圈裡。",
+        title: "存在你的裝置上",
+        description: "規則、設定和封鎖畫面文字都存在你的裝置上,密碼放在系統鑰匙圈裡。使用地理圍欄時,地圖請求會傳給 Apple,不會傳給我們。",
       },
       {
         title: "無需帳號",
@@ -243,7 +250,7 @@ const zhHant: Dictionary = {
   },
   legal: {
     backToHome: "返回首頁",
-    lastUpdated: "最後更新:2026 年 10 月 21 日",
+    lastUpdated: "最後更新:2026 年 12 月 17 日",
   },
   privacyPolicyPage: {
     title: "隱私政策",
@@ -252,7 +259,7 @@ const zhHant: Dictionary = {
         heading: "概述",
         body: "TimeBack(以下簡稱「本應用程式」)由 Hominexis 開發。我們高度重視您的隱私。本政策說明本應用程式如何處理您的資料。",
         principle:
-          "核心原則:TimeBack 不在任何外部伺服器上收集、傳輸或儲存任何個人資料。所有資料都保留在您的裝置上。",
+          "核心原則:TimeBack 沒有伺服器,我們從不接收您的個人資料。資料保留在您的裝置上,只有下文說明的兩種例外:向 Apple 傳送的地圖請求,以及可選的 iCloud 備份(副本儲存在您自己的 iCloud 帳號中)。",
       },
       notCollect: {
         heading: "我們不收集的資料",
@@ -268,7 +275,7 @@ const zhHant: Dictionary = {
       localData: {
         heading: "儲存在您裝置上的本地資料",
         intro:
-          "以下資料僅儲存在您的裝置上(App 本身的儲存空間和 Apple 的 App Group 容器),從不傳輸:",
+          "以下資料儲存在您的裝置上(App 本身的儲存空間和 Apple 的 App Group 容器),從不傳送給我們。如果您開啟 iCloud 備份,其中一部分也會複製到您自己的 iCloud 帳號(見下文「iCloud 備份」):",
         table: {
           headers: ["資料", "用途"],
           rows: [
@@ -283,6 +290,10 @@ const zhHant: Dictionary = {
             [
               "獎章紀錄",
               "您已獲得的獎章、距離下一級的進度,以及刻在獎章上的名字。獎章圖片和影片在裝置上產生,只有在您分享或儲存時才會離開裝置。",
+            ],
+            [
+              "附近的圖書館",
+              "如果您使用「圖書館」圍欄:在您周圍找到的圖書館,以及搜尋過的區域。此清單不包含在 iCloud 備份中。",
             ],
           ],
         },
@@ -303,8 +314,8 @@ const zhHant: Dictionary = {
           heading: "定位服務(CoreLocation)",
           items: [
             "僅用於地理圍欄功能",
-            "您裝置的目前位置在本地處理以判斷是否在已設定區域內 —— TimeBack 不會上傳(TimeBack 沒有伺服器)",
-            "您設定的區域座標僅儲存在裝置上的規則設定中",
+            "您裝置的目前位置在本地處理以判斷是否在已設定區域內,TimeBack 不會將其傳送給我們(TimeBack 沒有伺服器)。如果您使用「圖書館」圍欄,您周圍的大致區域會傳送至 Apple 地圖(見下文「地圖」)",
+            "您設定的區域座標儲存在裝置上的規則設定中;僅當您開啟 iCloud 備份時,也會儲存在您自己 iCloud 帳號的備份中",
             "您可以隨時在系統設定中關閉位置存取",
           ],
         },
@@ -314,8 +325,10 @@ const zhHant: Dictionary = {
             "用於在建立區域時顯示地圖並協助您尋找地點 —— 包括地址搜尋、附近地點、反向地理編碼",
             "當您在地址搜尋框中輸入文字時,您的查詢文字和大致地圖區域會傳送至 Apple Maps 以回傳建議",
             "當您拖曳圖釘或查詢附近地點(學校、圖書館)時,座標會傳送至 Apple Maps 以回傳地址或興趣點",
-            "這些地圖請求由 Apple 依其自身隱私政策處理 —— TimeBack 不儲存、不記錄、不中轉這些請求,也不會收到任何地圖資料",
-            "如果您不開啟區域建立地圖,則不會發出任何地圖請求",
+            "如果您加入並啟用「圖書館」圍欄,TimeBack 會透過 Apple 地圖尋找您周圍的圖書館。傳送給 Apple 的是您所在的大致區域,而不是精確位置。當您移動到新區域時,尋找也可能在背景進行",
+            "您的圍欄的地圖圖片也從 Apple 地圖載入,因此 Apple 會收到圖片所顯示的地圖區域",
+            "這些地圖請求由 Apple 依其自身隱私政策處理。TimeBack 不中轉這些請求,我們也不會收到任何地圖資料。找到的圖書館只儲存在您的裝置上",
+            "如果您沒有任何圍欄,也不開啟建立圍欄的頁面,則不會發出任何地圖請求",
           ],
         },
         biometric: {
@@ -334,26 +347,36 @@ const zhHant: Dictionary = {
             "我們不接收任何個人付款資訊",
           ],
         },
+        iCloudBackup: {
+          heading: "iCloud 備份(可選,預設關閉)",
+          items: [
+            "如果您在設定中開啟 iCloud 備份,您的規則(包括所選 App)、時間表、圍欄(包括名稱和位置)和獎章紀錄會在您自己的 iCloud 帳號中保留一份副本",
+            "獎章紀錄包含您每天省下的分鐘數,該數值由您的使用情況推算得出",
+            "密碼、Face ID 鎖設定、刻在獎章上的名字和詳細使用資料不包含在備份中",
+            "備份由 Apple 儲存在您的 Apple 帳號下,我們無法存取,也從不接收。關閉備份時,您可以選擇保留或刪除 iCloud 中的副本",
+          ],
+        },
       },
       retention: {
         heading: "資料保留",
         items: [
-          "所有資料僅儲存在您的裝置上",
-          "解除安裝應用程式將永久刪除所有資料",
-          "TimeBack 相關資料沒有雲端備份",
+          "資料儲存在您的裝置上。如果您開啟 iCloud 備份,規則、時間表、圍欄和獎章紀錄的副本也會儲存在您自己的 iCloud 帳號中",
+          "解除安裝應用程式將永久刪除裝置上的應用程式資料,但不包括 iCloud 中的備份",
+          "解除安裝後,iCloud 中的備份仍會保留,以便您重新安裝後恢復。如需刪除,請在 App 的設定中關閉 iCloud 備份,並選擇「刪除 iCloud 中的副本」",
           "每日計數器(使用量、干擾次數)在午夜自動重置",
         ],
       },
       children: {
         heading: "兒童隱私",
-        body: "TimeBack 可透過守護者密碼功能作為家長控制工具使用。本應用程式不會有意收集兒童的個人資訊。所有資料都保留在裝置本地。",
+        body: "TimeBack 可透過守護者密碼功能作為家長控制工具使用。本應用程式不會有意收集兒童的個人資訊。除本政策所述的 Apple 服務外,資料都保留在裝置上。",
       },
       thirdParty: {
         heading: "第三方服務",
         body: "TimeBack 不整合任何第三方分析、廣告或追蹤服務。僅與 Apple 伺服器進行以下外部通訊:",
         items: [
           "應用程式內購買交易驗證(StoreKit)",
-          "地圖與地理編碼(MapKit,用於建立區域時)—— 包括圖塊載入、地址搜尋、附近地點搜尋、反向地理編碼(由 Apple 處理,詳見 Apple 隱私政策)",
+          "地圖(MapKit,用於建立或檢視圍欄,以及使用「圖書館」圍欄時):包括地圖載入、地址搜尋、附近地點和圖書館搜尋、反向地理編碼(由 Apple 處理,詳見 Apple 隱私政策)",
+          "iCloud 備份,僅在您開啟時(由 Apple 儲存在您自己的 iCloud 帳號中)",
         ],
       },
       website: {
@@ -367,7 +390,7 @@ const zhHant: Dictionary = {
       },
       rights: {
         heading: "您的權利",
-        body: "由於我們不收集任何個人資料,我們的伺服器上沒有可存取、修改或刪除的個人資料。您裝置上的所有資料完全由您掌控,可透過解除安裝應用程式刪除。",
+        body: "由於我們不收集任何個人資料,我們的伺服器上沒有可存取、修改或刪除的個人資料。您裝置上的所有資料完全由您掌控,可透過解除安裝應用程式刪除。iCloud 中的副本可在 App 的設定中關閉 iCloud 備份時刪除。",
       },
       changes: {
         heading: "政策變更",
@@ -472,7 +495,7 @@ const zhHant: Dictionary = {
         bodyBefore: "您的隱私對我們很重要。請參閱我們的",
         link: "隱私政策",
         bodyAfter:
-          "了解本應用程式如何處理資料。總結:所有資料都儲存在您的裝置本地,從不向外部伺服器傳輸。",
+          "了解本應用程式如何處理資料。總結:您的資料儲存在您的裝置上,我們從不接收。地圖請求會傳送給 Apple;如果您開啟 iCloud 備份,副本會儲存在您自己的 iCloud 帳號中。",
       },
       ip: {
         heading: "7. 智慧財產權",

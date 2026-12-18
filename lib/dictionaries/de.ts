@@ -11,12 +11,12 @@ const de: Dictionary = {
     titleLine1: "Weniger Scrollen",
     titleLine2: "Mehr vom Leben",
     subtitle:
-      "Setz dir Limits, Pausen, Zeitpläne und Zonen über Apples Bildschirmzeit. Kein Konto, keine Werbung, und deine Daten bleiben auf deinem iPhone oder iPad.",
+      "Setz dir Limits, Pausen, Zeitpläne und Zonen über Apples Bildschirmzeit. Kein Konto, keine Werbung, und deine Daten landen nie bei uns.",
     exploreFeatures: "Funktionen entdecken",
     comingSoon: "Im App Store laden",
     trustNote: "Kostenlos • Privat • Kein Konto nötig",
-    badgePrivateTitle: "100 % privat",
-    badgePrivateSub: "Nur auf dem Gerät",
+    badgePrivateTitle: "Privat",
+    badgePrivateSub: "Wir sehen deine Daten nie",
     badgeBreaksTitle: "Automatische Pausen",
     badgeBreaksSub: "Pause nach langer Nutzung",
     screenshotAlt: "TimeBack-Regeln mit heutiger Nutzung, Tageslimit und Pausenmodus",
@@ -28,6 +28,13 @@ const de: Dictionary = {
     titleHighlight: "deinen Alltag",
     subtitle:
       "Regeln, Zeitpläne, Zonen und eigene Sperrbildschirme gegen Ablenkung. Deine Daten gibst du dafür nicht aus der Hand.",
+    upcoming: {
+      badge: "Demnächst",
+      title: "Eine Zone für Bibliotheken, wo immer du bist",
+      description:
+        "Füg die Zone „Bibliotheken“ hinzu und wähl deine Apps einmal aus. Auch in einer anderen Stadt oder einem anderen Land sucht TimeBack die Bibliotheken in deiner Nähe über Apple Karten, du musst sie nicht einzeln anlegen. Bist du angekommen und bleibst, werden die Apps gesperrt. Gehst du, sind sie wieder frei.",
+      note: "Welche Bibliotheken dabei sind, hängt von Apple Karten ab. Einzelne kannst du ausschalten. Nötig ist der Standortzugriff „Immer“ und in einer neuen Gegend eine Internetverbindung, um Bibliotheken zu finden.",
+    },
     items: [
       {
         title: "Tageslimits",
@@ -206,15 +213,15 @@ const de: Dictionary = {
   },
   privacy: {
     eyebrow: "Datenschutz",
-    titlePart1: "100 % privat.",
-    titleHighlight: "Nichts wird hochgeladen.",
+    titlePart1: "Wir haben keine Server.",
+    titleHighlight: "Deine Daten landen nie bei uns.",
     ever: "Niemals.",
     trustBadge: "Kostenlos. Keine Werbung. Keine SDKs von Drittanbietern.",
     items: [
       {
-        title: "Nur auf dem Gerät",
+        title: "Auf deinem Gerät gespeichert",
         description:
-          "Regeln, Einstellungen und Sperrbildschirmtexte bleiben auf deinem Gerät, Codes liegen im Schlüsselbund.",
+          "Regeln, Einstellungen und Sperrbildschirmtexte werden auf deinem Gerät gespeichert, Codes liegen im Schlüsselbund. Wenn du Zonen nutzt, gehen Kartenanfragen an Apple, nicht an uns.",
       },
       {
         title: "Kein Konto nötig",
@@ -251,7 +258,7 @@ const de: Dictionary = {
   },
   legal: {
     backToHome: "Zurück zur Startseite",
-    lastUpdated: "Zuletzt aktualisiert: 21. Oktober 2026",
+    lastUpdated: "Zuletzt aktualisiert: 17. Dezember 2026",
   },
   privacyPolicyPage: {
     title: "Datenschutzerklärung",
@@ -260,7 +267,7 @@ const de: Dictionary = {
         heading: "Überblick",
         body: "TimeBack („die App“) wird von Hominexis entwickelt. Wir nehmen deinen Datenschutz ernst. Diese Richtlinie erklärt, wie die App mit deinen Daten umgeht.",
         principle:
-          "Das Kernprinzip: TimeBack erfasst, überträgt oder speichert keine personenbezogenen Daten auf externen Servern. Alle Daten bleiben auf deinem Gerät.",
+          "Das Kernprinzip: TimeBack hat keine Server, und wir erhalten deine personenbezogenen Daten nie. Deine Daten bleiben auf deinem Gerät, mit zwei unten beschriebenen Ausnahmen: Kartenanfragen an Apple und das optionale iCloud-Backup, das eine Kopie in deinem eigenen iCloud-Account speichert.",
       },
       notCollect: {
         heading: "Daten, die wir NICHT erfassen",
@@ -276,7 +283,7 @@ const de: Dictionary = {
       localData: {
         heading: "Daten, die lokal auf deinem Gerät gespeichert werden",
         intro:
-          "Die folgenden Daten werden ausschließlich auf deinem Gerät gespeichert, im eigenen Speicher der App und in Apples App Group Container, und niemals übertragen:",
+          "Die folgenden Daten werden auf deinem Gerät gespeichert, im eigenen Speicher der App und in Apples App Group Container. Sie werden nie an uns gesendet. Wenn du das iCloud-Backup aktivierst, wird ein Teil davon auch in deinen eigenen iCloud-Account kopiert (siehe „iCloud-Backup“ unten):",
         table: {
           headers: ["Daten", "Zweck"],
           rows: [
@@ -310,6 +317,10 @@ const de: Dictionary = {
               "Medaillen",
               "Deine erhaltenen Medaillen, der Fortschritt bis zur nächsten Stufe und der Name, der darauf eingraviert wird. Medaillenbilder und -videos entstehen auf deinem Gerät und verlassen es nur, wenn du sie teilst oder sicherst.",
             ],
+            [
+              "Bibliotheken in der Nähe",
+              "Wenn du die Zone „Bibliotheken“ nutzt: in deiner Umgebung gefundene Bibliotheken und die durchsuchten Bereiche. Diese Liste ist nicht Teil des iCloud-Backups.",
+            ],
           ],
         },
       },
@@ -329,8 +340,8 @@ const de: Dictionary = {
           heading: "Ortungsdienste (CoreLocation)",
           items: [
             "Wird nur für die Geofence-Funktion verwendet",
-            "Der aktuelle Standort deines Geräts wird lokal verarbeitet, um festzustellen, ob du dich in einer konfigurierten Zone befindest — TimeBack lädt ihn nicht hoch (TimeBack hat keine Server)",
-            "Die von dir konfigurierten Zonenkoordinaten werden nur in deinen Regelkonfigurationen auf dem Gerät gespeichert",
+            "Der aktuelle Standort deines Geräts wird lokal verarbeitet, um festzustellen, ob du dich in einer konfigurierten Zone befindest. TimeBack sendet ihn nicht an uns (TimeBack hat keine Server). Wenn du die Zone „Bibliotheken“ nutzt, wird der ungefähre Bereich um dich herum an Apple Karten gesendet (siehe „Karten“ unten)",
+            "Die von dir konfigurierten Zonenkoordinaten werden in deinen Regelkonfigurationen auf dem Gerät gespeichert und, nur wenn du das iCloud-Backup aktivierst, auch im Backup in deinem eigenen iCloud-Account",
             "Du kannst den Standortzugriff jederzeit in den Systemeinstellungen deaktivieren",
           ],
         },
@@ -341,8 +352,10 @@ const de: Dictionary = {
             "Wird verwendet, um die Karte anzuzeigen und dir bei der Suche nach einem Ort beim Erstellen einer Zone zu helfen — Adresssuche, Orte in der Nähe und Reverse Geocoding",
             "Wenn du in das Adresssuchfeld tippst, werden dein Suchtext und die ungefähre Kartenregion an Apple Maps gesendet, um Vorschläge zurückzugeben",
             "Wenn du eine Stecknadel setzt oder Orte in der Nähe (Schulen, Bibliotheken) suchst, werden die Koordinaten an Apple Maps gesendet, um Adressen oder Points of Interest zurückzugeben",
-            "Diese Kartenanfragen werden von Apple gemäß Apples Datenschutzrichtlinie verarbeitet — TimeBack speichert, protokolliert oder leitet sie nicht weiter, und es werden keine Kartendaten an TimeBack gesendet",
-            "Wenn du die Zonenerstellungskarte nicht öffnest, werden keine Kartenanfragen gestellt",
+            "Wenn du die Zone „Bibliotheken“ hinzufügst und aktiviert lässt, sucht TimeBack über Apple Karten nach Bibliotheken in deiner Umgebung. An Apple wird dein ungefährer Bereich gesendet, nicht dein genauer Standort. Das kann auch im Hintergrund geschehen, wenn du in eine neue Gegend kommst",
+            "Auch die Kartenbilder deiner Zonen werden von Apple Karten geladen. Apple erhält dabei den angezeigten Kartenbereich",
+            "Diese Kartenanfragen werden von Apple gemäß Apples Datenschutzrichtlinie verarbeitet. TimeBack leitet sie nicht weiter, und wir erhalten keine Kartendaten. Die gefundenen Bibliotheken werden nur auf deinem Gerät gespeichert",
+            "Wenn du keine Zonen hast und die Zonenerstellung nicht öffnest, werden keine Kartenanfragen gestellt",
           ],
         },
         biometric: {
@@ -361,26 +374,36 @@ const de: Dictionary = {
             "Wir erhalten keine personenbezogenen Zahlungsinformationen",
           ],
         },
+        iCloudBackup: {
+          heading: "iCloud-Backup (optional, standardmäßig aus)",
+          items: [
+            "Wenn du das iCloud-Backup in den Einstellungen aktivierst, wird eine Kopie deiner Regeln (einschließlich der ausgewählten Apps), Zeitpläne, Zonen (einschließlich Namen und Standorten) und Medaillendaten in deinem eigenen iCloud-Account gespeichert",
+            "Die Medaillendaten enthalten die pro Tag zurückgewonnenen Minuten, die aus deiner Nutzung berechnet werden",
+            "Codes, die Einstellung der Face-ID-Sperre, der in Medaillen eingravierte Name und deine detaillierten Nutzungsdaten sind nicht enthalten",
+            "Apple speichert das Backup unter deinem Apple Account. Wir haben keinen Zugriff darauf und erhalten es nie. Wenn du das Backup deaktivierst, kannst du die Kopie in iCloud behalten oder löschen",
+          ],
+        },
       },
       retention: {
         heading: "Datenspeicherung",
         items: [
-          "Alle Daten werden nur auf deinem Gerät gespeichert",
-          "Das Deinstallieren der App löscht dauerhaft alle Daten",
-          "Es gibt kein Cloud-Backup für TimeBack-spezifische Daten",
+          "Daten werden auf deinem Gerät gespeichert. Wenn du das iCloud-Backup aktivierst, wird eine Kopie deiner Regeln, Zeitpläne, Zonen und Medaillendaten auch in deinem eigenen iCloud-Account gespeichert",
+          "Das Deinstallieren der App löscht dauerhaft ihre Daten auf dem Gerät, nicht aber ein Backup in iCloud",
+          "Ein iCloud-Backup bleibt nach der Deinstallation erhalten, damit du es nach einer Neuinstallation wiederherstellen kannst. Um es zu entfernen, deaktiviere das iCloud-Backup in den Einstellungen der App und wähle „Kopie aus iCloud löschen“",
           "Tageszähler (Nutzung, Ablenkungszähler) werden um Mitternacht automatisch zurückgesetzt",
         ],
       },
       children: {
         heading: "Datenschutz für Kinder",
-        body: "TimeBack kann über die Wächter-Code-Funktion als Kindersicherungstool verwendet werden. Die App erfasst wissentlich keine personenbezogenen Daten von Kindern. Alle Daten bleiben lokal auf dem Gerät.",
+        body: "TimeBack kann über die Wächter-Code-Funktion als Kindersicherungstool verwendet werden. Die App erfasst wissentlich keine personenbezogenen Daten von Kindern. Abgesehen von den in dieser Richtlinie beschriebenen Apple-Diensten bleiben die Daten auf dem Gerät.",
       },
       thirdParty: {
         heading: "Drittanbieter-Dienste",
         body: "TimeBack integriert keine Drittanbieter-Analyse-, Werbe- oder Tracking-Dienste. Die einzige externe Kommunikation erfolgt mit Apples Servern für:",
         items: [
           "In-App-Kauf-Transaktionsverifizierung (StoreKit)",
-          "Karten und Geocoding (MapKit, beim Erstellen einer Zone) — Kachel-Laden, Adresssuche, Suche nach Orten in der Nähe und Reverse Geocoding (von Apple verarbeitet, siehe Apples Datenschutzrichtlinie)",
+          "Karten (MapKit, beim Erstellen oder Anzeigen einer Zone oder bei Nutzung der Zone „Bibliotheken“): Laden der Karte, Adresssuche, Suche nach Orten und Bibliotheken in der Nähe und Reverse Geocoding (von Apple verarbeitet, siehe Apples Datenschutzrichtlinie)",
+          "iCloud-Backup, nur wenn du es aktivierst (von Apple in deinem eigenen iCloud-Account gespeichert)",
         ],
       },
       website: {
@@ -394,7 +417,7 @@ const de: Dictionary = {
       },
       rights: {
         heading: "Deine Rechte",
-        body: "Da wir keine personenbezogenen Daten erfassen, gibt es keine personenbezogenen Daten, auf die auf unseren Servern zugegriffen, geändert oder gelöscht werden kann. Alle Daten auf deinem Gerät stehen unter deiner vollständigen Kontrolle und können durch Deinstallation der App gelöscht werden.",
+        body: "Da wir keine personenbezogenen Daten erfassen, gibt es keine personenbezogenen Daten, auf die auf unseren Servern zugegriffen, geändert oder gelöscht werden kann. Alle Daten auf deinem Gerät stehen unter deiner vollständigen Kontrolle und können durch Deinstallation der App gelöscht werden. Eine Kopie in iCloud kannst du löschen, wenn du das iCloud-Backup in den Einstellungen der App deaktivierst.",
       },
       changes: {
         heading: "Änderungen dieser Richtlinie",
@@ -499,7 +522,7 @@ const de: Dictionary = {
         bodyBefore: "Dein Datenschutz ist uns wichtig. Bitte lies unsere ",
         link: "Datenschutzerklärung",
         bodyAfter:
-          ", um Details darüber zu erfahren, wie die App mit Daten umgeht. Zusammengefasst: Alle Daten werden lokal auf deinem Gerät gespeichert und werden niemals an externe Server übertragen.",
+          ", um Details darüber zu erfahren, wie die App mit Daten umgeht. Zusammengefasst: Deine Daten werden auf deinem Gerät gespeichert, und wir erhalten sie nie. Kartenanfragen gehen an Apple, und wenn du das iCloud-Backup aktivierst, wird eine Kopie in deinem eigenen iCloud-Account gespeichert.",
       },
       ip: {
         heading: "7. Geistiges Eigentum",

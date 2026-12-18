@@ -9,12 +9,12 @@ const en = {
     titleLine1: "Less scrolling",
     titleLine2: "More living",
     subtitle:
-      "Set limits, breaks, schedules, and focus zones with Apple's Screen Time tools. No account, no ads, and no data leaving your iPhone or iPad.",
+      "Set limits, breaks, schedules, and focus zones with Apple's Screen Time tools. No account, no ads, and your data never reaches us.",
     exploreFeatures: "Explore Features",
     comingSoon: "Download on the App Store",
     trustNote: "Free • Private • No account needed",
-    badgePrivateTitle: "100% Private",
-    badgePrivateSub: "On-device only",
+    badgePrivateTitle: "Private",
+    badgePrivateSub: "We never see your data",
     badgeBreaksTitle: "Break Mode",
     badgeBreaksSub: "Rest after long use",
     screenshotAlt: "TimeBack Rules screen showing today's usage, Daily Limit and Break Mode",
@@ -26,6 +26,13 @@ const en = {
     titleHighlight: "screen habits",
     subtitle:
       "Rules, schedules, zones and your own block screen, to cut distractions without handing over your data.",
+    upcoming: {
+      badge: "Coming soon",
+      title: "One library zone, wherever you go",
+      description:
+        "Add the Libraries zone and choose your apps once. Wherever you travel, TimeBack looks up the libraries around you in Apple Maps, so you never set them up one by one. Once you arrive and stay, those apps are blocked. They come back when you leave.",
+      note: "Coverage depends on Apple Maps, and you can switch off any library you don't want. Needs Always location access, plus an internet connection to find libraries in a new area.",
+    },
     items: [
       {
         title: "Daily Limits",
@@ -204,15 +211,15 @@ const en = {
   },
   privacy: {
     eyebrow: "Privacy First",
-    titlePart1: "100% Private.",
-    titleHighlight: "Zero Data Uploaded.",
+    titlePart1: "We run no servers.",
+    titleHighlight: "Your data never reaches us.",
     ever: "Ever.",
     trustBadge: "Free. No ads. No third-party SDKs.",
     items: [
       {
-        title: "On-Device Only",
+        title: "Stored on Your Device",
         description:
-          "Rules, settings and block screen text stay on your device, and passcodes are kept in its keychain.",
+          "Rules, settings and block screen text are stored on your device, and passcodes are kept in its keychain. When you use zones, map requests go to Apple, not to us.",
       },
       {
         title: "No Account Required",
@@ -249,7 +256,7 @@ const en = {
   },
   legal: {
     backToHome: "Back to Home",
-    lastUpdated: "Last updated: October 21, 2026",
+    lastUpdated: "Last updated: December 17, 2026",
   },
   privacyPolicyPage: {
     title: "Privacy Policy",
@@ -258,7 +265,7 @@ const en = {
         heading: "Overview",
         body: 'TimeBack ("the App") is developed by Hominexis. We take your privacy seriously. This policy explains how the App handles your data.',
         principle:
-          "The core principle: TimeBack does not collect, transmit, or store any personal data on external servers. All data remains on your device.",
+          "The core principle: TimeBack has no servers, and we never receive your personal data. Your data stays on your device, with two exceptions described below: map requests to Apple, and the optional iCloud Backup, which keeps a copy in your own iCloud account.",
       },
       notCollect: {
         heading: "Data We Do NOT Collect",
@@ -274,7 +281,7 @@ const en = {
       localData: {
         heading: "Data Stored Locally on Your Device",
         intro:
-          "The following data is stored exclusively on your device, in the App's own storage and Apple's App Group container, and is never transmitted:",
+          "The following data is stored on your device, in the App's own storage and Apple's App Group container. It is never sent to us. If you turn on iCloud Backup, part of it is also copied to your own iCloud account (see iCloud Backup below):",
         table: {
           headers: ["Data", "Purpose"],
           rows: [
@@ -311,6 +318,10 @@ const en = {
               "Medals",
               "Medals you've earned, progress toward the next tier and the name engraved on them. Medal images and videos are made on your device and leave it only when you share or save them.",
             ],
+            [
+              "Nearby libraries",
+              "If you use the Libraries zone: libraries found around you and the areas searched. This list is not part of iCloud Backup.",
+            ],
           ],
         },
       },
@@ -330,8 +341,8 @@ const en = {
           heading: "Location Services (CoreLocation)",
           items: [
             "Used only for the Geofence feature",
-            "Your device's current location is processed locally to determine if you are inside a configured zone — TimeBack does not upload it (TimeBack has no servers)",
-            "Zone coordinates you configure are stored only in your rule configurations on-device",
+            "Your device's current location is processed locally to determine if you are inside a configured zone. TimeBack does not send it to us (TimeBack has no servers). If you use the Libraries zone, the approximate area around you is sent to Apple Maps (see Maps below)",
+            "Zone coordinates you configure are stored in your rule configurations on-device and, only if you turn on iCloud Backup, in the backup in your own iCloud account",
             "You can disable location access at any time in system Settings",
           ],
         },
@@ -341,8 +352,10 @@ const en = {
             "Used to display the map and help you find a place when creating a zone — address search, nearby places, and reverse geocoding",
             "When you type in the address search box, your query text and approximate map region are sent to Apple Maps to return suggestions",
             "When you drop a pin or look up nearby places (schools, libraries), the coordinates are sent to Apple Maps to return addresses or points of interest",
-            "These map requests are handled by Apple under Apple's privacy policy — TimeBack does not store, log, or relay them, and no map data is sent to TimeBack",
-            "If you do not open the zone-creation map, no map requests are made",
+            "If you add a Libraries zone and keep it on, TimeBack uses Apple Maps to find libraries around you. Your approximate area, not your exact position, is sent to Apple. This can also happen in the background when you move to a new area",
+            "Map pictures of your zones are also loaded from Apple Maps, so Apple receives the map area they show",
+            "These map requests are handled by Apple under Apple's privacy policy. TimeBack does not relay them, and we receive no map data. The libraries found are saved only on your device",
+            "If you have no zones and do not open zone creation, no map requests are made",
           ],
         },
         biometric: {
@@ -361,26 +374,36 @@ const en = {
             "We do not receive any personal payment information",
           ],
         },
+        iCloudBackup: {
+          heading: "iCloud Backup (optional, off by default)",
+          items: [
+            "If you turn on iCloud Backup in Settings, a copy of your rules (including the apps you selected), schedules, zones (including their names and locations) and medal records is kept in your own iCloud account",
+            "Medal records include the minutes you took back each day, which are worked out from your usage",
+            "Passcodes, the Face ID lock setting, the name engraved on medals and your detailed usage data are not included",
+            "Apple stores the backup under your Apple Account. We cannot access it and never receive it. When you turn the backup off, you can choose to keep the copy in iCloud or delete it",
+          ],
+        },
       },
       retention: {
         heading: "Data Retention",
         items: [
-          "All data is stored on your device only",
-          "Uninstalling the App permanently deletes all data",
-          "There is no cloud backup of TimeBack-specific data",
+          "Data is stored on your device. If you turn on iCloud Backup, a copy of your rules, schedules, zones and medal records is also kept in your own iCloud account",
+          "Uninstalling the App permanently deletes its data on the device, except for a backup in iCloud",
+          "An iCloud backup remains after you uninstall the App, so you can restore it when you reinstall. To remove it, turn off iCloud Backup in the App's Settings and choose Delete Copy from iCloud",
           "Daily counters (usage, distraction count) reset automatically at midnight",
         ],
       },
       children: {
         heading: "Children's Privacy",
-        body: "TimeBack can be used as a parental control tool via the Guardian Passcode feature. The App does not knowingly collect personal information from children. All data remains local to the device.",
+        body: "TimeBack can be used as a parental control tool via the Guardian Passcode feature. The App does not knowingly collect personal information from children. Data stays on the device, apart from the Apple services described in this policy.",
       },
       thirdParty: {
         heading: "Third-Party Services",
         body: "TimeBack does not integrate any third-party analytics, advertising, or tracking services. The only external communication is with Apple's servers for:",
         items: [
           "In-App Purchase transaction verification (StoreKit)",
-          "Maps and geocoding (MapKit, when you create a zone) — tile loading, address search, nearby-place search, and reverse geocoding (handled by Apple, see Apple's privacy policy)",
+          "Maps (MapKit, when you create or view a zone, or use the Libraries zone): map loading, address search, nearby-place and library search, and reverse geocoding (handled by Apple, see Apple's privacy policy)",
+          "iCloud Backup, only if you turn it on (stored by Apple in your own iCloud account)",
         ],
       },
       website: {
@@ -394,7 +417,7 @@ const en = {
       },
       rights: {
         heading: "Your Rights",
-        body: "Since we do not collect any personal data, there is no personal data to access, modify, or delete from our servers. All data on your device is under your full control and can be deleted by uninstalling the App.",
+        body: "Since we do not collect any personal data, there is no personal data to access, modify, or delete from our servers. All data on your device is under your full control and can be deleted by uninstalling the App. A copy in iCloud can be deleted when you turn off iCloud Backup in the App's Settings.",
       },
       changes: {
         heading: "Changes to This Policy",
@@ -499,7 +522,7 @@ const en = {
         bodyBefore: "Your privacy is important to us. Please refer to our ",
         link: "Privacy Policy",
         bodyAfter:
-          " for details on how the App handles data. In summary: all data is stored locally on your device and is never transmitted to external servers.",
+          " for details on how the App handles data. In summary: your data is stored on your device and we never receive it. Map requests go to Apple, and if you turn on iCloud Backup, a copy is kept in your own iCloud account.",
       },
       ip: {
         heading: "7. Intellectual Property",

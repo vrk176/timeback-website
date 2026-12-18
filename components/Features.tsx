@@ -84,6 +84,41 @@ const cardVariants = {
   },
 };
 
+/** Decorative globe with a pin on several continents: one zone, many libraries. */
+function LibraryGlobe() {
+  const pins = [
+    [62, 78],
+    [104, 58],
+    [146, 84],
+    [84, 128],
+    [136, 136],
+  ];
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 200 200"
+      fill="none"
+      className="mx-auto w-40 shrink-0 md:mx-0 md:w-56 lg:w-64"
+    >
+      <circle cx="100" cy="100" r="84" className="fill-violet/40 stroke-violet-soft" strokeWidth="2" />
+      <g className="stroke-violet-soft/50" strokeWidth="1.5">
+        <ellipse cx="100" cy="100" rx="42" ry="84" />
+        <path d="M100 16v168M16 100h168M28 58h144M28 142h144" />
+      </g>
+      {pins.map(([x, y]) => (
+        <g key={`${x}-${y}`} transform={`translate(${x} ${y})`}>
+          <circle r="15" className="fill-lime/25" />
+          <path
+            d="M0 11C-5 5-8 1-8-3a8 8 0 1116 0c0 4-3 8-8 14z"
+            className="fill-lime"
+          />
+          <circle cy="-3" r="3" className="fill-midnight" />
+        </g>
+      ))}
+    </svg>
+  );
+}
+
 export default function Features({
   dict,
   newBadge,
@@ -110,6 +145,32 @@ export default function Features({
         <p className="text-lg text-text-secondary max-w-2xl mx-auto">
           {dict.subtitle}
         </p>
+      </motion.div>
+
+      {/* Announced, not shipped yet: kept out of `items` so the JSON-LD
+          featureList only names features people can use today. */}
+      <motion.div
+        className="scene-midnight relative mb-6 flex flex-col gap-8 overflow-hidden rounded-3xl p-7 md:flex-row md:items-center md:gap-12 md:p-12"
+        initial={{ opacity: 0, y: 30 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.5 }}
+      >
+        <div className="flex-1">
+          <span className="inline-block rounded-full bg-lime px-3 py-1 text-xs font-bold text-midnight">
+            {dict.upcoming.badge}
+          </span>
+          <h3 className="mt-4 text-2xl md:text-4xl font-black text-white text-balance">
+            {dict.upcoming.title}
+          </h3>
+          <p className="mt-4 max-w-2xl leading-relaxed text-white/85">
+            {dict.upcoming.description}
+          </p>
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-white/70">
+            {dict.upcoming.note}
+          </p>
+        </div>
+        <LibraryGlobe />
       </motion.div>
 
       <motion.div

@@ -11,12 +11,12 @@ const es: Dictionary = {
     titleLine1: "Menos pantalla",
     titleLine2: "Más vida",
     subtitle:
-      "Pon límites, descansos, horarios y zonas de concentración con las herramientas de Tiempo de uso de Apple. Sin cuenta, sin anuncios y sin que tus datos salgan de tu dispositivo.",
+      "Pon límites, descansos, horarios y zonas de concentración con las herramientas de Tiempo de uso de Apple. Sin cuenta, sin anuncios y sin que tus datos lleguen a nosotros.",
     exploreFeatures: "Ver funciones",
     comingSoon: "Descárgalo en el App Store",
     trustNote: "Gratis • Privado • Sin cuenta",
-    badgePrivateTitle: "100 % privado",
-    badgePrivateSub: "Solo en tu dispositivo",
+    badgePrivateTitle: "Privado",
+    badgePrivateSub: "No vemos tus datos",
     badgeBreaksTitle: "Descansos automáticos",
     badgeBreaksSub: "Un descanso tras mucho uso",
     screenshotAlt: "Pantalla de reglas de TimeBack con el uso de hoy, el límite diario y el modo descanso",
@@ -28,6 +28,13 @@ const es: Dictionary = {
     titleHighlight: "tu día a día",
     subtitle:
       "Reglas, horarios, zonas y pantallas de bloqueo personalizadas que reducen las distracciones sin pedirte tus datos.",
+    upcoming: {
+      badge: "Próximamente",
+      title: "Una sola zona para las bibliotecas, estés donde estés",
+      description:
+        "Añade la zona «Bibliotecas» y elige tus apps una sola vez. Aunque cambies de ciudad o de país, TimeBack busca en Apple Maps las bibliotecas que tienes cerca, sin que tengas que añadirlas una a una. Cuando llegas y te quedas, las apps se bloquean. Al salir, se desbloquean.",
+      note: "La cobertura depende de Apple Maps y puedes desactivar las bibliotecas que no quieras. Requiere acceso a la ubicación «Siempre» y conexión a internet para encontrar bibliotecas en una zona nueva.",
+    },
     items: [
       {
         title: "Límites diarios",
@@ -206,15 +213,15 @@ const es: Dictionary = {
   },
   privacy: {
     eyebrow: "Privacidad",
-    titlePart1: "100 % privado.",
-    titleHighlight: "Cero datos enviados.",
+    titlePart1: "No tenemos servidores.",
+    titleHighlight: "Tus datos no nos llegan.",
     ever: "Nunca.",
     trustBadge: "Gratis. Sin anuncios. Sin SDK de terceros.",
     items: [
       {
-        title: "Solo en tu dispositivo",
+        title: "Guardado en tu dispositivo",
         description:
-          "Las reglas, los ajustes y los textos de bloqueo se quedan en tu dispositivo, y los códigos se guardan en el llavero.",
+          "Las reglas, los ajustes y los textos de bloqueo se guardan en tu dispositivo, y los códigos, en el llavero. Cuando usas zonas, las peticiones de mapas se envían a Apple, no a nosotros.",
       },
       {
         title: "Sin cuenta",
@@ -251,7 +258,7 @@ const es: Dictionary = {
   },
   legal: {
     backToHome: "Volver al inicio",
-    lastUpdated: "Última actualización: 21 de octubre de 2026",
+    lastUpdated: "Última actualización: 17 de diciembre de 2026",
   },
   privacyPolicyPage: {
     title: "Política de privacidad",
@@ -260,7 +267,7 @@ const es: Dictionary = {
         heading: "Resumen",
         body: "TimeBack (“la App”) está desarrollada por Hominexis. Nos tomamos tu privacidad en serio. Esta política explica cómo la App trata tus datos.",
         principle:
-          "El principio de fondo: TimeBack no recopila, transmite ni almacena ningún dato personal en servidores externos. Todos los datos se quedan en tu dispositivo.",
+          "El principio de fondo: TimeBack no tiene servidores y nunca recibimos tus datos personales. Tus datos se quedan en tu dispositivo, con dos excepciones que se explican más abajo: las peticiones de mapas a Apple y la copia en iCloud opcional, que guarda una copia en tu propia cuenta de iCloud.",
       },
       notCollect: {
         heading: "Datos que NO recopilamos",
@@ -276,7 +283,7 @@ const es: Dictionary = {
       localData: {
         heading: "Datos guardados localmente en tu dispositivo",
         intro:
-          "Los siguientes datos se guardan exclusivamente en tu dispositivo, en el almacenamiento propio de la App y en el contenedor App Group de Apple, y nunca se transmiten:",
+          "Los siguientes datos se guardan en tu dispositivo, en el almacenamiento propio de la App y en el contenedor App Group de Apple. Nunca se nos envían. Si activas la copia en iCloud, una parte también se copia en tu propia cuenta de iCloud (consulta «Copia en iCloud» más abajo):",
         table: {
           headers: ["Dato", "Finalidad"],
           rows: [
@@ -313,6 +320,10 @@ const es: Dictionary = {
               "Medallas",
               "Las medallas que has conseguido, el progreso hacia el siguiente nivel y el nombre grabado en ellas. Las imágenes y videos de las medallas se crean en tu dispositivo y solo salen de él cuando los compartes o guardas.",
             ],
+            [
+              "Bibliotecas cercanas",
+              "Si usas la zona «Bibliotecas»: las bibliotecas encontradas a tu alrededor y las áreas en las que se buscó. Esta lista no forma parte de la copia en iCloud.",
+            ],
           ],
         },
       },
@@ -332,8 +343,8 @@ const es: Dictionary = {
           heading: "Servicios de ubicación (CoreLocation)",
           items: [
             "Se usan únicamente para la función de zonas",
-            "La ubicación actual de tu dispositivo se procesa localmente para saber si estás dentro de una zona configurada — TimeBack no la envía a ningún sitio (TimeBack no tiene servidores)",
-            "Las coordenadas de las zonas que configuras se guardan solo en tus reglas, en el dispositivo",
+            "La ubicación actual de tu dispositivo se procesa localmente para saber si estás dentro de una zona configurada. TimeBack no nos la envía (TimeBack no tiene servidores). Si usas la zona «Bibliotecas», el área aproximada que te rodea se envía a Apple Maps (consulta «Mapas» más abajo)",
+            "Las coordenadas de las zonas que configuras se guardan en tus reglas, en el dispositivo, y, solo si activas la copia en iCloud, en la copia de tu propia cuenta de iCloud",
             "Puedes desactivar el acceso a la ubicación cuando quieras en Configuración del sistema",
           ],
         },
@@ -343,8 +354,10 @@ const es: Dictionary = {
             "Se usan para mostrar el mapa y ayudarte a encontrar un lugar al crear una zona — búsqueda de direcciones, lugares cercanos y geocodificación inversa",
             "Cuando escribes en el buscador de direcciones, tu texto de búsqueda y la región aproximada del mapa se envían a Apple Maps para devolverte sugerencias",
             "Cuando colocas un pin o buscas lugares cercanos (escuelas, bibliotecas), las coordenadas se envían a Apple Maps para devolverte direcciones o puntos de interés",
-            "Apple gestiona estas peticiones de mapas conforme a su propia política de privacidad — TimeBack no las guarda, ni las registra, ni las retransmite, y no recibe ningún dato de mapas",
-            "Si no abres el mapa de creación de zonas, no se hace ninguna petición de mapas",
+            "Si añades una zona «Bibliotecas» y la mantienes activada, TimeBack usa Apple Maps para encontrar bibliotecas a tu alrededor. A Apple se le envía tu área aproximada, no tu posición exacta. Esto también puede ocurrir en segundo plano cuando te desplazas a un área nueva",
+            "Las imágenes de mapa de tus zonas también se cargan desde Apple Maps, por lo que Apple recibe el área del mapa que muestran",
+            "Apple gestiona estas peticiones de mapas conforme a su propia política de privacidad. TimeBack no las retransmite y no recibimos ningún dato de mapas. Las bibliotecas encontradas se guardan solo en tu dispositivo",
+            "Si no tienes ninguna zona y no abres la creación de zonas, no se hace ninguna petición de mapas",
           ],
         },
         biometric: {
@@ -363,26 +376,36 @@ const es: Dictionary = {
             "No recibimos ninguna información personal de pago",
           ],
         },
+        iCloudBackup: {
+          heading: "Copia en iCloud (opcional, desactivada por defecto)",
+          items: [
+            "Si activas la copia en iCloud en la Configuración de la App, se guarda una copia de tus reglas (con las apps seleccionadas), horarios, zonas (con sus nombres y ubicaciones) y registros de medallas en tu propia cuenta de iCloud",
+            "Los registros de medallas incluyen los minutos que recuperaste cada día, calculados a partir de tu uso",
+            "No se incluyen los códigos, el ajuste del bloqueo con Face ID, el nombre grabado en las medallas ni tus datos de uso detallados",
+            "Apple guarda la copia en tu cuenta de Apple. No podemos acceder a ella y nunca la recibimos. Al desactivarla, puedes elegir si conservas o eliminas la copia de iCloud",
+          ],
+        },
       },
       retention: {
         heading: "Conservación de los datos",
         items: [
-          "Todos los datos se guardan solo en tu dispositivo",
-          "Desinstalar la App elimina todos los datos de forma permanente",
-          "No hay copia de seguridad en la nube de los datos propios de TimeBack",
+          "Los datos se guardan en tu dispositivo. Si activas la copia en iCloud, también se guarda una copia de tus reglas, horarios, zonas y registros de medallas en tu propia cuenta de iCloud",
+          "Desinstalar la App elimina de forma permanente sus datos del dispositivo, pero no una copia guardada en iCloud",
+          "La copia en iCloud se conserva después de desinstalar la App, para que puedas restaurarla si la vuelves a instalar. Para eliminarla, desactiva la copia en iCloud en la Configuración de la App y elige «Eliminar la copia de iCloud»",
           "Los contadores diarios (uso, número de distracciones) se reinician automáticamente a medianoche",
         ],
       },
       children: {
         heading: "Privacidad de los menores",
-        body: "TimeBack puede usarse como herramienta de control parental mediante la función de código del guardián. La App no recopila conscientemente información personal de menores. Todos los datos se quedan en el dispositivo.",
+        body: "TimeBack puede usarse como herramienta de control parental mediante la función de código del guardián. La App no recopila conscientemente información personal de menores. Los datos se quedan en el dispositivo, salvo por los servicios de Apple descritos en esta política.",
       },
       thirdParty: {
         heading: "Servicios de terceros",
         body: "TimeBack no integra ningún servicio de analítica, publicidad o rastreo de terceros. La única comunicación externa es con los servidores de Apple, para:",
         items: [
           "Verificar las transacciones de compras dentro de la app (StoreKit)",
-          "Mapas y geocodificación (MapKit, cuando creas una zona) — carga de mosaicos, búsqueda de direcciones, búsqueda de lugares cercanos y geocodificación inversa (lo gestiona Apple; consulta su política de privacidad)",
+          "Mapas (MapKit, cuando creas o ves una zona, o usas la zona «Bibliotecas»): carga de mapas, búsqueda de direcciones, búsqueda de lugares y bibliotecas cercanos y geocodificación inversa (lo gestiona Apple; consulta su política de privacidad)",
+          "Copia en iCloud, solo si la activas (Apple la guarda en tu propia cuenta de iCloud)",
         ],
       },
       website: {
@@ -396,7 +419,7 @@ const es: Dictionary = {
       },
       rights: {
         heading: "Tus derechos",
-        body: "Como no recopilamos ningún dato personal, no hay datos personales que consultar, modificar o eliminar en nuestros servidores. Todos los datos de tu dispositivo están bajo tu control y puedes borrarlos desinstalando la App.",
+        body: "Como no recopilamos ningún dato personal, no hay datos personales que consultar, modificar o eliminar en nuestros servidores. Todos los datos de tu dispositivo están bajo tu control y puedes borrarlos desinstalando la App. La copia de iCloud se puede eliminar al desactivar la copia en iCloud en la Configuración de la App.",
       },
       changes: {
         heading: "Cambios en esta política",
@@ -501,7 +524,7 @@ const es: Dictionary = {
         bodyBefore: "Tu privacidad nos importa. Consulta nuestra ",
         link: "Política de privacidad",
         bodyAfter:
-          " para saber cómo trata los datos la App. En resumen: todos los datos se guardan localmente en tu dispositivo y nunca se transmiten a servidores externos.",
+          " para saber cómo trata los datos la App. En resumen: tus datos se guardan en tu dispositivo y nunca los recibimos. Las peticiones de mapas se envían a Apple y, si activas la copia en iCloud, se guarda una copia en tu propia cuenta de iCloud.",
       },
       ip: {
         heading: "7. Propiedad intelectual",

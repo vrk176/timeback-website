@@ -11,12 +11,12 @@ const tr: Dictionary = {
     titleLine1: "Uygulamaları",
     titleLine2: "gerçekten engelle",
     subtitle:
-      "Apple'ın Ekran Süresi araçlarıyla sınırlar, molalar, programlar ve odak bölgeleri kur. Hesap yok, reklam yok, hiçbir veri iPhone'undan ya da iPad'inden çıkmaz.",
+      "Apple'ın Ekran Süresi araçlarıyla sınırlar, molalar, programlar ve odak bölgeleri kur. Hesap yok, reklam yok, verilerin bize hiç ulaşmaz.",
     exploreFeatures: "Özellikleri Keşfet",
     comingSoon: "App Store'dan İndir",
     trustNote: "Ücretsiz • Gizli • Hesap gerekmez",
-    badgePrivateTitle: "%100 Gizli",
-    badgePrivateSub: "Yalnızca aygıtında",
+    badgePrivateTitle: "Gizli",
+    badgePrivateSub: "Verilerini görmeyiz",
     badgeBreaksTitle: "Mola Modu",
     badgeBreaksSub: "Uzun kullanımdan sonra ara",
     screenshotAlt: "TimeBack'in Kurallar ekranı: bugünkü kullanım, Günlük Sınır ve Mola Modu",
@@ -28,6 +28,13 @@ const tr: Dictionary = {
     titleHighlight: "ekran alışkanlıkların için",
     subtitle:
       "Kurallar, programlar, bölgeler ve sana ait bir engel ekranı. Dikkat dağıtan şeyleri azaltırsın, verilerini kimseye vermezsin.",
+    upcoming: {
+      badge: "Yakında",
+      title: "Nereye gidersen git, kütüphaneler için tek bölge",
+      description:
+        "“Kütüphaneler” bölgesini ekle ve uygulamalarını bir kez seç. Başka bir şehre ya da ülkeye gitsen de TimeBack, yakınındaki kütüphaneleri Apple Haritalar'da bulur; tek tek eklemen gerekmez. Kütüphaneye varıp orada kaldığında uygulamalar engellenir, ayrılınca engel kalkar.",
+      note: "Kapsam Apple Haritalar'a bağlıdır ve istemediğin kütüphaneleri kapatabilirsin. “Her Zaman” konum izni, yeni bir bölgede kütüphane bulmak için de internet bağlantısı gerekir.",
+    },
     items: [
       {
         title: "Günlük Sınırlar",
@@ -206,15 +213,15 @@ const tr: Dictionary = {
   },
   privacy: {
     eyebrow: "Önce Gizlilik",
-    titlePart1: "%100 gizli.",
-    titleHighlight: "Hiçbir veri yüklenmez.",
+    titlePart1: "Sunucumuz yok.",
+    titleHighlight: "Verilerin bize ulaşmaz.",
     ever: "Hiçbir zaman.",
     trustBadge: "Ücretsiz. Reklam yok. Üçüncü taraf SDK yok.",
     items: [
       {
-        title: "Yalnızca Aygıtında",
+        title: "Aygıtında Saklanır",
         description:
-          "Kurallar, ayarlar ve engel ekranı metinleri aygıtında kalır; parolalar aygıtın anahtar zincirinde saklanır.",
+          "Kurallar, ayarlar ve engel ekranı metinleri aygıtında, parolalar aygıtın anahtar zincirinde saklanır. Bölgeleri kullandığında harita istekleri bize değil, Apple'a gider.",
       },
       {
         title: "Hesap Gerekmez",
@@ -251,7 +258,7 @@ const tr: Dictionary = {
   },
   legal: {
     backToHome: "Ana Sayfaya Dön",
-    lastUpdated: "Son güncelleme: 21 Ekim 2026",
+    lastUpdated: "Son güncelleme: 17 Aralık 2026",
   },
   privacyPolicyPage: {
     title: "Gizlilik Politikası",
@@ -260,7 +267,7 @@ const tr: Dictionary = {
         heading: "Genel Bakış",
         body: "TimeBack (“Uygulama”), Hominexis tarafından geliştirilmiştir. Gizliliğini ciddiye alıyoruz. Bu politika, Uygulama'nın verilerini nasıl işlediğini açıklar.",
         principle:
-          "Temel ilke: TimeBack hiçbir kişisel veriyi toplamaz, aktarmaz ya da harici sunucularda saklamaz. Tüm veriler aygıtında kalır.",
+          "Temel ilke: TimeBack'in sunucusu yoktur ve kişisel verilerin bize hiçbir zaman ulaşmaz. Verilerin aygıtında kalır; bunun aşağıda açıklanan iki istisnası vardır: Apple'a gönderilen harita istekleri ve bir kopyayı kendi iCloud hesabında tutan, isteğe bağlı iCloud Yedeği.",
       },
       notCollect: {
         heading: "Toplamadığımız Veriler",
@@ -276,7 +283,7 @@ const tr: Dictionary = {
       localData: {
         heading: "Aygıtında Yerel Olarak Saklanan Veriler",
         intro:
-          "Aşağıdaki veriler, uygulamanın kendi depolama alanı ve Apple'ın App Group kapsayıcısı kullanılarak yalnızca aygıtında saklanır ve hiçbir zaman aktarılmaz:",
+          "Aşağıdaki veriler, uygulamanın kendi depolama alanı ve Apple'ın App Group kapsayıcısı kullanılarak aygıtında saklanır ve bize hiçbir zaman gönderilmez. iCloud Yedeği'ni açarsan bunların bir kısmı kendi iCloud hesabına da kopyalanır (aşağıdaki “iCloud Yedeği” bölümüne bak):",
         table: {
           headers: ["Veri", "Amaç"],
           rows: [
@@ -313,6 +320,10 @@ const tr: Dictionary = {
               "Madalyalar",
               "Kazandığın madalyalar, bir sonraki seviyeye ilerlemen ve madalyalara kazınan ad. Madalya görselleri ve videoları aygıtında oluşturulur; yalnızca sen paylaştığında ya da kaydettiğinde aygıttan çıkar.",
             ],
+            [
+              "Yakındaki kütüphaneler",
+              "“Kütüphaneler” bölgesini kullanıyorsan: çevrende bulunan kütüphaneler ve arama yapılan alanlar. Bu liste iCloud Yedeği'ne dahil değildir.",
+            ],
           ],
         },
       },
@@ -332,8 +343,8 @@ const tr: Dictionary = {
           heading: "Konum Servisleri (CoreLocation)",
           items: [
             "Yalnızca bölge (coğrafi sınır) özelliği için kullanılır",
-            "Aygıtının o anki konumu, ayarladığın bir bölgenin içinde olup olmadığını belirlemek için yerel olarak işlenir; TimeBack bu konumu hiçbir yere yüklemez (TimeBack'in sunucusu yoktur)",
-            "Ayarladığın bölge koordinatları yalnızca aygıttaki kural yapılandırmalarında saklanır",
+            "Aygıtının o anki konumu, ayarladığın bir bölgenin içinde olup olmadığını belirlemek için yerel olarak işlenir; TimeBack bu konumu bize göndermez (TimeBack'in sunucusu yoktur). “Kütüphaneler” bölgesini kullanıyorsan çevrendeki yaklaşık alan Apple Haritalar'a gönderilir (aşağıdaki “Haritalar” bölümüne bak)",
+            "Ayarladığın bölge koordinatları aygıttaki kural yapılandırmalarında ve yalnızca iCloud Yedeği'ni açarsan kendi iCloud hesabındaki yedekte saklanır",
             "Konum erişimini istediğin zaman sistem Ayarlar'ından kapatabilirsin",
           ],
         },
@@ -343,8 +354,10 @@ const tr: Dictionary = {
             "Bölge oluştururken haritayı göstermek ve bir yer bulmana yardımcı olmak için kullanılır: adres arama, yakındaki yerler ve ters coğrafi kodlama",
             "Adres arama kutusuna yazdığında, öneri döndürebilmesi için yazdığın metin ve yaklaşık harita bölgesi Apple Haritalar'a gönderilir",
             "Bir raptiye bıraktığında ya da yakındaki yerlere (okullar, kütüphaneler) baktığında, adres ya da ilgi çekici yer döndürebilmesi için koordinatlar Apple Haritalar'a gönderilir",
-            "Bu harita istekleri Apple tarafından, Apple'ın gizlilik politikasına göre işlenir; TimeBack bunları saklamaz, kaydetmez ya da aktarmaz ve TimeBack'e hiçbir harita verisi gönderilmez",
-            "Bölge oluşturma haritasını açmazsan hiçbir harita isteği yapılmaz",
+            "“Kütüphaneler” bölgesini ekleyip açık tutarsan TimeBack, çevrendeki kütüphaneleri bulmak için Apple Haritalar'ı kullanır. Apple'a tam konumun değil, bulunduğun yaklaşık alan gönderilir. Yeni bir alana geçtiğinde bu işlem arka planda da yapılabilir",
+            "Bölgelerinin harita görüntüleri de Apple Haritalar'dan yüklenir; bu nedenle gösterilen harita alanı Apple'a iletilir",
+            "Bu harita istekleri Apple tarafından, Apple'ın gizlilik politikasına göre işlenir. TimeBack bunlara aracılık etmez ve bize hiçbir harita verisi ulaşmaz. Bulunan kütüphaneler yalnızca aygıtına kaydedilir",
+            "Hiç bölgen yoksa ve bölge oluşturmayı açmazsan hiçbir harita isteği yapılmaz",
           ],
         },
         biometric: {
@@ -363,26 +376,36 @@ const tr: Dictionary = {
             "Kişisel ödeme bilgilerinden hiçbiri bize ulaşmaz",
           ],
         },
+        iCloudBackup: {
+          heading: "iCloud Yedeği (isteğe bağlı, varsayılan olarak kapalı)",
+          items: [
+            "Ayarlar'da iCloud Yedeği'ni açarsan kurallarının (seçtiğin uygulamalarla birlikte), programlarının, bölgelerinin (adları ve konumlarıyla birlikte) ve madalya kayıtlarının bir kopyası kendi iCloud hesabında tutulur",
+            "Madalya kayıtları, kullanımından hesaplanan günlük geri kazanılmış dakikaları içerir",
+            "Parolalar, Face ID kilidi ayarı, madalyalara işlenen ad ve ayrıntılı kullanım verilerin yedeğe dahil değildir",
+            "Yedek, Apple tarafından Apple Hesabın altında saklanır. Biz ona erişemeyiz ve yedek bize hiçbir zaman ulaşmaz. Yedeği kapatırken iCloud'daki kopyayı tutmayı ya da silmeyi seçebilirsin",
+          ],
+        },
       },
       retention: {
         heading: "Verilerin Saklanması",
         items: [
-          "Tüm veriler yalnızca aygıtında saklanır",
-          "Uygulama'yı kaldırmak tüm verileri kalıcı olarak siler",
-          "TimeBack'e özgü verilerin bulut yedeği yoktur",
+          "Veriler aygıtında saklanır. iCloud Yedeği'ni açarsan kurallarının, programlarının, bölgelerinin ve madalya kayıtlarının bir kopyası kendi iCloud hesabında da tutulur",
+          "Uygulama'yı kaldırmak aygıttaki verilerini kalıcı olarak siler; iCloud'daki yedek bunun dışındadır",
+          "iCloud Yedeği, Uygulama'yı kaldırdıktan sonra da kalır; böylece yeniden yüklediğinde geri yükleyebilirsin. Silmek için Uygulama'nın Ayarlar bölümünde iCloud Yedeği'ni kapat ve “Kopyayı iCloud'dan Sil” seçeneğini seç",
           "Günlük sayaçlar (kullanım, dikkat dağılması sayısı) gece yarısı otomatik olarak sıfırlanır",
         ],
       },
       children: {
         heading: "Çocukların Gizliliği",
-        body: "TimeBack, Koruyucu Parolası özelliği sayesinde ebeveyn denetimi aracı olarak kullanılabilir. Uygulama, çocuklardan bilerek kişisel bilgi toplamaz. Tüm veriler aygıtta yerel olarak kalır.",
+        body: "TimeBack, Koruyucu Parolası özelliği sayesinde ebeveyn denetimi aracı olarak kullanılabilir. Uygulama, çocuklardan bilerek kişisel bilgi toplamaz. Bu politikada açıklanan Apple hizmetleri dışında veriler aygıtta kalır.",
       },
       thirdParty: {
         heading: "Üçüncü Taraf Hizmetler",
         body: "TimeBack hiçbir üçüncü taraf analiz, reklam ya da takip hizmetiyle entegre değildir. Tek dış iletişim, şu amaçlarla Apple'ın sunucularıyla kurulur:",
         items: [
           "Uygulama içi satın alma işlemlerinin doğrulanması (StoreKit)",
-          "Haritalar ve coğrafi kodlama (MapKit, bölge oluşturduğunda): harita karolarının yüklenmesi, adres arama, yakındaki yerleri arama ve ters coğrafi kodlama (Apple tarafından işlenir, Apple'ın gizlilik politikasına bak)",
+          "Haritalar (MapKit, bölge oluşturduğunda ya da görüntülediğinde veya “Kütüphaneler” bölgesini kullandığında): haritaların yüklenmesi, adres arama, yakındaki yerleri ve kütüphaneleri arama ve ters coğrafi kodlama (Apple tarafından işlenir, Apple'ın gizlilik politikasına bak)",
+          "iCloud Yedeği, yalnızca açarsan (Apple tarafından kendi iCloud hesabında saklanır)",
         ],
       },
       website: {
@@ -396,7 +419,7 @@ const tr: Dictionary = {
       },
       rights: {
         heading: "Hakların",
-        body: "Hiçbir kişisel veri toplamadığımız için sunucularımızda erişilecek, değiştirilecek ya da silinecek kişisel veri de yoktur. Aygıtındaki tüm veriler tamamen senin denetimindedir ve Uygulama'yı kaldırarak silinebilir.",
+        body: "Hiçbir kişisel veri toplamadığımız için sunucularımızda erişilecek, değiştirilecek ya da silinecek kişisel veri de yoktur. Aygıtındaki tüm veriler tamamen senin denetimindedir ve Uygulama'yı kaldırarak silinebilir. iCloud'daki kopya, Uygulama'nın Ayarlar bölümünde iCloud Yedeği'ni kapatırken silinebilir.",
       },
       changes: {
         heading: "Bu Politikadaki Değişiklikler",
@@ -501,7 +524,7 @@ const tr: Dictionary = {
         bodyBefore: "Gizliliğin bizim için önemli. Uygulama'nın verileri nasıl işlediğine dair ayrıntılar için lütfen ",
         link: "Gizlilik Politikamıza",
         bodyAfter:
-          " bak. Kısacası: tüm veriler yerel olarak aygıtında saklanır ve hiçbir zaman harici sunuculara aktarılmaz.",
+          " bak. Kısacası: verilerin aygıtında saklanır ve bize hiçbir zaman ulaşmaz. Harita istekleri Apple'a gönderilir; iCloud Yedeği'ni açarsan bir kopya kendi iCloud hesabında tutulur.",
       },
       ip: {
         heading: "7. Fikri Mülkiyet",

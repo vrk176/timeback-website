@@ -66,6 +66,10 @@ const en: FaqContent = {
       q: "I forgot my TimeBack passcode / I'm locked out. What now?",
       a: "Which way out you have depends on what you turned on.\n\nIf the Face ID lock is on, you are not stuck: at the lock screen, use Face ID — and if it doesn't recognise you (or the camera is covered, or you have failed it a few times), the system offers your device passcode instead. That is iOS's own fallback, not ours, and it always works if you know how to unlock the phone itself. If you also set a TimeBack passcode, the lock screen has a Use TimeBack Passcode button as a second way in.\n\nIf you have entered a wrong passcode several times, TimeBack pauses the keypad for a while — one minute after the fifth wrong entry, then five, then fifteen, then an hour at most. Nothing is lost and nothing needs to be reset: the countdown on screen runs down on its own, and entering the right passcode clears the counter completely. There is no hidden penalty for waiting it out, and no way to make it go faster.\n\nIf you have forgotten the TimeBack passcode itself and the Face ID lock is off, there is no back door — by design. TimeBack has no account and no server, so there is nobody who could verify who you are and let you back in; anything that could reset your passcode from this device could be used by whoever is holding your phone, which would defeat the point of setting one. The remedy is the same one that applies to a forgotten Guardian Passcode — which gates Unlock Once, deleting or turning off a rule/schedule/zone, turning Prevent App Deletion off, and changing or removing the Guardian Passcode itself: delete TimeBack and install it again. That clears your passcodes along with your rules and history — a real cost, which is why it's the last resort rather than a button in Settings.",
     },
+    {
+      q: "Why does the block screen sometimes show an old page when the app locks again?",
+      a: "After you tap Use 15 min and stay inside the app for the whole time, the app locks again when the time is up. The block screen you see at that moment can be the same one from 15 minutes ago: same button, same unlock time.\n\nThis comes from iOS. While you stay in the app, iOS keeps the last block screen and shows it again instead of asking TimeBack for a new one. TimeBack has no way to tell iOS to redraw it.\n\nTapping Use 15 min on that old page won't unlock the app again. That button only works once per Unlock Once. Instead, the page refreshes on the spot and shows the current state, including the correct unlock time.\n\nYou can also get the current page by leaving the app and opening it again.",
+    },
   ],
   contact: {
     heading: "Didn't find your answer?",
@@ -126,6 +130,10 @@ const zhHans: FaqContent = {
     {
       q: "忘记 TimeBack 密码、被锁在外面了怎么办？",
       a: "出路取决于你当初开了哪些开关。\n\n如果开着面容 ID 锁，你不会被困住：在锁屏上先用面容 ID；如果它认不出你（遮住了摄像头，或者刚刚连着失败过几次），系统会转而要求你输入设备密码。这一层降级是 iOS 自己做的，不是 TimeBack 做的——只要你能解锁这台手机，它就一定能用。如果你同时设了 TimeBack 密码，锁屏上还有一个「使用 TimeBack 密码」的入口。\n\n如果你已经连着输错了几次，TimeBack 会把键盘暂停一段时间——第五次输错后等一分钟，之后依次是五分钟、十五分钟，最长一小时。什么都不会丢，也不需要重置任何东西：屏幕上的倒计时会自己走完，而只要输对一次，计数就彻底清零。等下去没有额外的惩罚，也没有让它变快的办法。\n\n如果你忘记的正是 TimeBack 密码本身、而且没有开面容 ID 锁，那么没有后门——这是有意的。TimeBack 没有账号、没有服务器，没有任何人能核实你的身份再把你放进来；而任何能在这台设备上重置密码的入口，拿着你手机的人同样能走，那样设这把密码就失去了意义。出路和忘记守护者密码时是同一条——守护者密码管的是「临时解锁」、删除或关闭规则/时间表/围栏、关闭「防止删除 App」、以及修改或移除守护者密码本身：删除 TimeBack 再重新安装。这会把密码连同你的规则和历史一起清空——代价是真实的，所以它是最后一招，而不是设置里的一个按钮。",
+    },
+    {
+      q: "重新锁上时，为什么拦截页还是之前那一张？",
+      a: "点了「再用 15 分钟」之后一直留在这个 App 里，时间用完时 App 会重新锁上。这时出现的拦截页，可能还是 15 分钟前那一张：按钮一样，解锁时间也是旧的。\n\n这是 iOS 的做法。只要你没离开这个 App，iOS 会留着上一张拦截页，再次锁上时直接拿出来用，不会向 TimeBack 要一张新的。TimeBack 没有办法让 iOS 重画。\n\n在这张旧页面上点「再用 15 分钟」，不会再次解锁。这个按钮每次「临时解锁」只能用一回。点了之后页面会当场刷新成现在的状态，解锁时间也会变成正确的。\n\n离开这个 App 再打开，也能看到最新的页面。",
     },
   ],
   contact: {
@@ -188,6 +196,10 @@ const zhHant: FaqContent = {
       q: "忘記 TimeBack 密碼、被鎖在外面了怎麼辦？",
       a: "出路取決於你當初開了哪些開關。\n\n如果開著 Face ID 鎖，你不會被困住：在鎖定畫面上先用 Face ID；如果它認不出你（鏡頭被遮住，或剛剛連續失敗了幾次），系統會改為要求你輸入裝置密碼。這一層備援是 iOS 自己做的，不是 TimeBack 做的——只要你能解鎖這支手機，它就一定能用。如果你同時設定了 TimeBack 密碼，鎖定畫面上還有一個「使用 TimeBack 密碼」按鈕，可以從那裡進去。\n\n如果你已經連續輸錯好幾次，TimeBack 會把鍵盤暫停一段時間——第五次輸錯後等一分鐘，之後依序是五分鐘、十五分鐘，最長一小時。什麼都不會遺失，也不需要重設任何東西：畫面上的倒數會自己跑完，而只要輸對一次，計數就會完全歸零。等下去沒有額外的懲罰，也沒有讓它變快的方法。\n\n如果你忘記的正是 TimeBack 密碼本身、而且沒有開 Face ID 鎖，那就沒有後門——這是刻意的。TimeBack 沒有帳號、沒有伺服器，沒有任何人能核實你的身分再讓你進來；而任何能在這台裝置上重設密碼的入口，拿著你手機的人也同樣能用，那設這組密碼就失去了意義。出路和忘記守護者密碼時是同一條——守護者密碼管的是「臨時解鎖」、刪除或關閉規則、時間表或圍欄、關閉「防止刪除 App」，以及修改或移除守護者密碼本身：刪除 TimeBack 再重新安裝。這會把密碼連同你的規則和紀錄一起清空——代價是真實的，所以它是最後一招，而不是設定裡的一個按鈕。",
     },
+    {
+      q: "重新鎖上時，為什麼封鎖畫面還是之前那一張？",
+      a: "按了「再用 15 分鐘」之後一直留在這個 App 裡，時間用完時 App 會重新鎖上。這時出現的封鎖畫面，可能還是 15 分鐘前那一張：按鈕一樣，解鎖時間也是舊的。\n\n這是 iOS 的做法。只要你沒離開這個 App，iOS 會留著上一張封鎖畫面，再次鎖上時直接拿出來用，不會向 TimeBack 要一張新的。TimeBack 沒有辦法讓 iOS 重畫。\n\n在這張舊畫面上按「再用 15 分鐘」，不會再次解鎖。這個按鈕每次「臨時解鎖」只能用一回。按了之後畫面會當場更新成現在的狀態，解鎖時間也會變成正確的。\n\n離開這個 App 再打開，也能看到最新的畫面。",
+    },
   ],
   contact: {
     heading: "還是沒找到答案？",
@@ -248,6 +260,10 @@ const ja: FaqContent = {
     {
       q: "TimeBack のパスコードを忘れた／ロックされて入れないときは？",
       a: "どんな出口があるかは、何をオンにしていたかで決まります。\n\nFace IDロックがオンなら、閉じ込められることはありません。ロック画面で Face ID を使ってください — 認識されない場合（カメラが隠れている、または何度か失敗した場合など）は、システムが代わりにデバイスのパスコードを求めます。これは TimeBack ではなく iOS 自身の代替手段なので、デバイス本体のロックを解除できるなら必ず使えます。TimeBack のパスコードも設定しているなら、ロック画面の「TimeBackのパスコードを使う」ボタンがもうひとつの入り口になります。\n\nパスコードを何度も間違えた場合、TimeBack はしばらくキーパッドを一時停止します — 5回目の誤入力で1分、その後は5分、15分と延び、最長で1時間です。何も失われず、何かをリセットする必要もありません。画面のカウントダウンは自然に進み、正しいパスコードを一度入力すればカウンターは完全にリセットされます。待つことに隠れたペナルティはなく、早める方法もありません。\n\nTimeBack のパスコードそのものを忘れていて、Face IDロックもオフの場合、裏口はありません — 意図的にそうしています。TimeBack にはアカウントもサーバーもないので、あなたが本人かどうかを確認して中に入れてあげられる人は誰もいません。それに、このデバイス上でパスコードをリセットできる手段があれば、あなたのデバイスを手にした誰にでも同じことができてしまい、パスコードを設定する意味がなくなります。対処法は、ガーディアンパスコードを忘れたときと同じです（ガーディアンパスコードは「一時解除」、ルール・スケジュール・ゾーンの削除やオフ、「アプリの削除を防止」のオフ、そしてガーディアンパスコード自体の変更や削除を守っています）。つまり、TimeBack を削除して、もう一度インストールしてください。パスコードはルールや履歴と一緒に消去されます — 代償は本物なので、これは設定の中のボタンではなく、最後の手段なのです。",
+    },
+    {
+      q: "再びロックされたとき、ブロック画面が前のままなのはなぜ？",
+      a: "「あと15分」をタップしたあと、そのまま同じ App を使い続けると、時間が切れたところで App はもう一度ロックされます。このとき表示されるブロック画面が、15分前のものと同じことがあります。ボタンも解除時刻も前のままです。\n\nこれは iOS の動作です。その App から離れないかぎり、iOS は直前のブロック画面を保持していて、再びロックするときにそれをそのまま表示します。TimeBack に新しい画面を求めることはありません。TimeBack から iOS に描き直しを指示する方法もありません。\n\nこの古い画面で「あと15分」をタップしても、もう一度解除されることはありません。このボタンは「一時解除」1回につき1度だけ使えます。タップすると画面がその場で更新され、現在の状態と正しい解除時刻が表示されます。\n\nApp をいったん離れて開き直しても、最新の画面になります。",
     },
   ],
   contact: {
@@ -310,6 +326,10 @@ const ko: FaqContent = {
       q: "TimeBack 비밀번호를 잊었거나 잠겨서 들어갈 수 없어요. 어떻게 하나요?",
       a: "어떤 출구가 있는지는 무엇을 켜 두었는지에 달려 있습니다.\n\nFace ID 잠금이 켜져 있다면 갇힐 일은 없습니다. 잠금 화면에서 Face ID를 사용하세요 — 얼굴을 인식하지 못하면(카메라가 가려졌거나 몇 번 실패했을 때) 시스템이 대신 기기 암호를 요청합니다. 이는 TimeBack이 아니라 iOS 자체의 대체 수단이라, 휴대폰 잠금을 풀 줄만 안다면 언제나 통합니다. TimeBack 비밀번호도 설정해 두었다면 잠금 화면의 「TimeBack 비밀번호 사용」 버튼이 또 하나의 입구가 됩니다.\n\n비밀번호를 여러 번 틀렸다면 TimeBack이 한동안 키패드를 멈춥니다 — 다섯 번째로 틀리면 1분, 이후 5분, 15분, 최대 1시간까지입니다. 잃는 것도 없고 초기화할 것도 없습니다. 화면의 카운트다운은 저절로 끝나고, 올바른 비밀번호를 한 번 입력하면 횟수는 완전히 초기화됩니다. 기다린다고 숨은 불이익이 있지도 않고, 더 빨리 끝낼 방법도 없습니다.\n\nTimeBack 비밀번호 자체를 잊었고 Face ID 잠금도 꺼져 있다면, 뒷문은 없습니다 — 의도된 설계입니다. TimeBack에는 계정도 서버도 없어서, 본인임을 확인하고 다시 들여보내 줄 사람이 아무도 없습니다. 게다가 이 기기에서 비밀번호를 재설정할 수 있는 방법이 있다면 휴대폰을 손에 쥔 누구라도 똑같이 쓸 수 있으니, 비밀번호를 설정한 의미가 사라집니다. 해결책은 보호자 비밀번호를 잊었을 때와 같습니다(보호자 비밀번호는 「임시 해제」, 규칙·스케줄·구역의 삭제나 끄기, 「앱 삭제 방지」 끄기, 그리고 보호자 비밀번호 자체의 변경이나 제거를 지킵니다). 바로 TimeBack을 삭제하고 다시 설치하는 것입니다. 그러면 규칙과 기록과 함께 비밀번호도 지워집니다 — 실제로 치르는 대가이기에, 설정 속 버튼이 아니라 최후의 수단인 것입니다.",
     },
+    {
+      q: "다시 잠길 때 차단 화면이 이전 화면 그대로인 이유는 무엇인가요?",
+      a: "「15분 더」를 누른 뒤 그 앱에 계속 머물러 있으면, 시간이 다 됐을 때 앱이 다시 잠깁니다. 이때 나타나는 차단 화면이 15분 전 화면과 같을 수 있어요. 버튼도, 해제 시각도 예전 그대로입니다.\n\n이것은 iOS의 동작입니다. 그 앱을 벗어나지 않는 한 iOS는 마지막 차단 화면을 보관해 두었다가, 다시 잠글 때 그대로 보여 줍니다. TimeBack에 새 화면을 요청하지 않습니다. TimeBack이 iOS에 화면을 다시 그리라고 요청할 방법도 없습니다.\n\n이 예전 화면에서 「15분 더」를 눌러도 다시 풀리지 않습니다. 이 버튼은 「임시 해제」 한 번에 한 번만 쓸 수 있습니다. 누르면 화면이 그 자리에서 새로 고쳐져 현재 상태와 올바른 해제 시각이 표시됩니다.\n\n앱을 나갔다가 다시 열어도 최신 화면을 볼 수 있습니다.",
+    },
   ],
   contact: {
     heading: "원하는 답을 못 찾으셨나요?",
@@ -371,6 +391,10 @@ const de: FaqContent = {
       q: "Ich habe meinen TimeBack-Code vergessen / komme nicht mehr rein. Was jetzt?",
       a: "Welcher Ausweg dir bleibt, hängt davon ab, was du eingeschaltet hast.\n\nIst die Face-ID-Sperre an, sitzt du nicht fest: Nutze auf dem Entsperrbildschirm von TimeBack Face ID — und wenn es dich nicht erkennt (oder die Kamera verdeckt ist oder es ein paarmal fehlgeschlagen ist), bietet dir das System stattdessen deinen Gerätecode an. Das ist die Ausweichlösung von iOS selbst, nicht unsere, und sie funktioniert immer, solange du weißt, wie du das Telefon selbst entsperrst. Hast du zusätzlich einen TimeBack-Code eingerichtet, gibt es auf dem Entsperrbildschirm außerdem den Button „TimeBack-Code verwenden“ als zweiten Weg hinein.\n\nHast du den Code mehrmals falsch eingegeben, pausiert TimeBack das Tastenfeld eine Weile — eine Minute nach der fünften Fehleingabe, dann fünf, dann fünfzehn, höchstens eine Stunde. Es geht nichts verloren, und nichts muss zurückgesetzt werden: Der Countdown auf dem Bildschirm läuft von selbst ab, und der richtige Code setzt den Zähler vollständig zurück. Abwarten hat keine versteckte Strafe, und schneller geht es auch nicht.\n\nHast du den TimeBack-Code selbst vergessen und ist die Face-ID-Sperre aus, gibt es keine Hintertür — mit Absicht. TimeBack hat kein Konto und keinen Server, also gibt es niemanden, der prüfen könnte, wer du bist, und dich wieder hineinlassen könnte; alles, womit sich dein Code auf diesem Gerät zurücksetzen ließe, könnte auch jeder nutzen, der dein Telefon in der Hand hält — und dann wäre ein Code sinnlos. Der Ausweg ist derselbe wie bei einem vergessenen Wächter-Code (der „Einmal entsperren“, das Löschen oder Ausschalten einer Regel, eines Zeitplans oder einer Zone, das Ausschalten von „App-Löschung verhindern“ sowie das Ändern oder Entfernen des Wächter-Codes selbst absichert): Lösche TimeBack und installiere es neu. Dabei werden deine Codes zusammen mit deinen Regeln und deinem Verlauf gelöscht — ein echter Preis, und deshalb ist das der letzte Ausweg und kein Button in den Einstellungen.",
     },
+    {
+      q: "Warum zeigt der Sperrbildschirm manchmal eine alte Seite, wenn die App wieder gesperrt wird?",
+      a: "Wenn du auf „Noch 15 Min“ tippst und die ganze Zeit in der App bleibst, wird sie nach Ablauf der Zeit wieder gesperrt. Der Sperrbildschirm, den du dann siehst, kann derselbe sein wie vor 15 Minuten: dieselbe Taste, dieselbe Entsperrzeit.\n\nDas liegt an iOS. Solange du in der App bleibst, behält iOS den letzten Sperrbildschirm und zeigt ihn erneut an, statt bei TimeBack einen neuen anzufordern. TimeBack kann iOS nicht anweisen, ihn neu zu zeichnen.\n\nEin Tipp auf „Noch 15 Min“ auf dieser alten Seite entsperrt die App nicht noch einmal. Die Taste funktioniert pro „Einmal entsperren“ nur ein einziges Mal. Stattdessen wird die Seite sofort aktualisiert und zeigt den aktuellen Stand samt richtiger Entsperrzeit.\n\nDie aktuelle Seite bekommst du auch, wenn du die App verlässt und wieder öffnest.",
+    },
   ],
   contact: {
     heading: "Keine passende Antwort gefunden?",
@@ -431,6 +455,10 @@ const fr: FaqContent = {
     {
       q: "J'ai oublié mon code TimeBack / je n'arrive plus à entrer. Que faire ?",
       a: "L'issue dont vous disposez dépend de ce que vous avez activé.\n\nSi le verrouillage Face ID est activé, vous n'êtes pas coincé : sur l'écran de verrouillage de TimeBack, utilisez Face ID — et s'il ne vous reconnaît pas (caméra masquée, ou plusieurs échecs d'affilée), le système vous propose à la place le code de votre appareil. C'est le recours d'iOS lui-même, pas le nôtre, et il fonctionne toujours si vous savez déverrouiller le téléphone lui-même. Si vous avez aussi défini un code TimeBack, l'écran de verrouillage propose un bouton « Utiliser le code TimeBack » comme second accès.\n\nSi vous avez saisi un code erroné plusieurs fois, TimeBack met le clavier en pause pendant un moment — une minute après la cinquième erreur, puis cinq, puis quinze, et une heure au maximum. Rien n'est perdu et rien n'est à réinitialiser : le compte à rebours à l'écran s'écoule tout seul, et saisir le bon code remet complètement le compteur à zéro. Attendre n'entraîne aucune pénalité cachée, et il n'existe aucun moyen d'accélérer.\n\nSi c'est le code TimeBack lui-même que vous avez oublié et que le verrouillage Face ID est désactivé, il n'y a pas de porte dérobée — c'est voulu. TimeBack n'a ni compte ni serveur : personne ne peut vérifier votre identité pour vous laisser rentrer ; et tout ce qui permettrait de réinitialiser votre code depuis cet appareil pourrait servir à quiconque tient votre téléphone, ce qui ôterait tout intérêt à en définir un. Le remède est le même que pour un code gardien oublié (lequel protège « Déverrouiller une fois », la suppression ou la désactivation d'une règle, d'un horaire ou d'une zone, la désactivation d'« Empêcher la suppression d'apps », ainsi que la modification ou la suppression du code gardien lui-même) : supprimez TimeBack et réinstallez-le. Vos codes sont alors effacés avec vos règles et votre historique — un vrai coût, et c'est pourquoi c'est le dernier recours plutôt qu'un bouton dans les Réglages.",
+    },
+    {
+      q: "Pourquoi l'écran de blocage affiche-t-il parfois une ancienne page quand l'app se reverrouille ?",
+      a: "Si vous touchez « + 15 min » et restez dans l'app pendant tout ce temps, elle se reverrouille une fois le délai écoulé. L'écran de blocage qui s'affiche alors peut être celui d'il y a 15 minutes : même bouton, même heure de déverrouillage.\n\nCela vient d'iOS. Tant que vous restez dans l'app, iOS conserve le dernier écran de blocage et le réaffiche au lieu d'en demander un nouveau à TimeBack. TimeBack n'a aucun moyen de demander à iOS de le redessiner.\n\nToucher « + 15 min » sur cette ancienne page ne déverrouille pas l'app une seconde fois. Ce bouton ne fonctionne qu'une fois par « Déverrouiller une fois ». À la place, la page s'actualise sur-le-champ et affiche l'état actuel, avec la bonne heure de déverrouillage.\n\nVous pouvez aussi obtenir la page à jour en quittant l'app puis en la rouvrant.",
     },
   ],
   contact: {

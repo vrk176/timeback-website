@@ -32,8 +32,8 @@ const de: Dictionary = {
       badge: "Neu",
       title: "Eine Zone für Bibliotheken, wo immer du bist",
       description:
-        "Füg die Zone „Bibliotheken“ hinzu und wähl deine Apps einmal aus. Auch in einer anderen Stadt oder einem anderen Land sucht TimeBack die Bibliotheken in deiner Nähe über Apple Karten, du musst sie nicht einzeln anlegen. Bist du angekommen und bleibst, werden die Apps gesperrt. Gehst du, sind sie wieder frei.",
-      note: "Welche Bibliotheken dabei sind, hängt von Apple Karten ab. Einzelne kannst du ausschalten. Nötig ist der Standortzugriff „Immer“ und in einer neuen Gegend eine Internetverbindung, um Bibliotheken zu finden.",
+        "Füg die Zone „Bibliotheken“ hinzu und wähl deine Apps einmal aus. Auch in einer anderen Stadt oder einem anderen Land findet TimeBack die Bibliotheken in deiner Nähe automatisch, du musst sie nicht einzeln anlegen. Bist du angekommen und bleibst, werden die Apps gesperrt. Gehst du, sind sie wieder frei.",
+      note: "Welche Bibliotheken dabei sind, ist je nach Region unterschiedlich. Einzelne kannst du ausschalten. Nötig ist der Standortzugriff „Immer“ und in einer neuen Gegend eine Internetverbindung, um Bibliotheken zu finden.",
     },
     items: [
       {

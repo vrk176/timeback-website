@@ -30,8 +30,8 @@ const en = {
       badge: "New",
       title: "One library zone, wherever you go",
       description:
-        "Add the Libraries zone and choose your apps once. Wherever you travel, TimeBack looks up the libraries around you in Apple Maps, so you never set them up one by one. Once you arrive and stay, those apps are blocked. They come back when you leave.",
-      note: "Coverage depends on Apple Maps, and you can switch off any library you don't want. Needs Always location access, plus an internet connection to find libraries in a new area.",
+        "Add the Libraries zone and choose your apps once. Wherever you travel, TimeBack finds the libraries around you automatically, so you never set them up one by one. Once you arrive and stay, those apps are blocked. They come back when you leave.",
+      note: "Coverage varies by region, and you can switch off any library you don't want. Needs Always location access, plus an internet connection to find libraries in a new area.",
     },
     items: [
       {

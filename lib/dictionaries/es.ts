@@ -32,8 +32,8 @@ const es: Dictionary = {
       badge: "Novedad",
       title: "Una sola zona para las bibliotecas, estés donde estés",
       description:
-        "Añade la zona «Bibliotecas» y elige tus apps una sola vez. Aunque cambies de ciudad o de país, TimeBack busca en Apple Maps las bibliotecas que tienes cerca, sin que tengas que añadirlas una a una. Cuando llegas y te quedas, las apps se bloquean. Al salir, se desbloquean.",
-      note: "La cobertura depende de Apple Maps y puedes desactivar las bibliotecas que no quieras. Requiere acceso a la ubicación «Siempre» y conexión a internet para encontrar bibliotecas en una zona nueva.",
+        "Añade la zona «Bibliotecas» y elige tus apps una sola vez. Aunque cambies de ciudad o de país, TimeBack encuentra automáticamente las bibliotecas que tienes cerca, sin que tengas que añadirlas una a una. Cuando llegas y te quedas, las apps se bloquean. Al salir, se desbloquean.",
+      note: "La cobertura varía según la región y puedes desactivar las bibliotecas que no quieras. Requiere acceso a la ubicación «Siempre» y conexión a internet para encontrar bibliotecas en una zona nueva.",
     },
     items: [
       {

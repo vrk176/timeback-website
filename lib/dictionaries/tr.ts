@@ -32,8 +32,8 @@ const tr: Dictionary = {
       badge: "Yeni",
       title: "Nereye gidersen git, kütüphaneler için tek bölge",
       description:
-        "“Kütüphaneler” bölgesini ekle ve uygulamalarını bir kez seç. Başka bir şehre ya da ülkeye gitsen de TimeBack, yakınındaki kütüphaneleri Apple Haritalar'da bulur; tek tek eklemen gerekmez. Kütüphaneye varıp orada kaldığında uygulamalar engellenir, ayrılınca engel kalkar.",
-      note: "Kapsam Apple Haritalar'a bağlıdır ve istemediğin kütüphaneleri kapatabilirsin. “Her Zaman” konum izni, yeni bir bölgede kütüphane bulmak için de internet bağlantısı gerekir.",
+        "“Kütüphaneler” bölgesini ekle ve uygulamalarını bir kez seç. Başka bir şehre ya da ülkeye gitsen de TimeBack, yakınındaki kütüphaneleri otomatik olarak bulur; tek tek eklemen gerekmez. Kütüphaneye varıp orada kaldığında uygulamalar engellenir, ayrılınca engel kalkar.",
+      note: "Kapsam bölgeye göre değişir ve istemediğin kütüphaneleri kapatabilirsin. “Her Zaman” konum izni, yeni bir bölgede kütüphane bulmak için de internet bağlantısı gerekir.",
     },
     items: [
       {

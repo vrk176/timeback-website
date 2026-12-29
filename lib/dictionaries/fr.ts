@@ -32,8 +32,8 @@ const fr: Dictionary = {
       badge: "Nouveau",
       title: "Une seule zone pour les bibliothèques, où que vous soyez",
       description:
-        "Ajoutez la zone « Bibliothèques » et choisissez vos apps une seule fois. Dans une autre ville ou un autre pays, TimeBack trouve les bibliothèques autour de vous dans Plans d'Apple, sans que vous ayez à les ajouter une par une. Une fois que vous êtes sur place et que vous y restez, les apps se bloquent. Elles se libèrent à votre départ.",
-      note: "La couverture dépend de Plans d'Apple, et vous pouvez désactiver les bibliothèques de votre choix. Nécessite l'accès à la position réglé sur « Toujours », ainsi qu'une connexion Internet pour trouver les bibliothèques d'un nouveau secteur.",
+        "Ajoutez la zone « Bibliothèques » et choisissez vos apps une seule fois. Dans une autre ville ou un autre pays, TimeBack trouve automatiquement les bibliothèques autour de vous, sans que vous ayez à les ajouter une par une. Une fois que vous êtes sur place et que vous y restez, les apps se bloquent. Elles se libèrent à votre départ.",
+      note: "La couverture varie selon les régions, et vous pouvez désactiver les bibliothèques de votre choix. Nécessite l'accès à la position réglé sur « Toujours », ainsi qu'une connexion Internet pour trouver les bibliothèques d'un nouveau secteur.",
     },
     items: [
       {

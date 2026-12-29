@@ -29,7 +29,7 @@ const tr: Dictionary = {
     subtitle:
       "Kurallar, programlar, bölgeler ve sana ait bir engel ekranı. Dikkat dağıtan şeyleri azaltırsın, verilerini kimseye vermezsin.",
     upcoming: {
-      badge: "Yakında",
+      badge: "Yeni",
       title: "Nereye gidersen git, kütüphaneler için tek bölge",
       description:
         "“Kütüphaneler” bölgesini ekle ve uygulamalarını bir kez seç. Başka bir şehre ya da ülkeye gitsen de TimeBack, yakınındaki kütüphaneleri Apple Haritalar'da bulur; tek tek eklemen gerekmez. Kütüphaneye varıp orada kaldığında uygulamalar engellenir, ayrılınca engel kalkar.",

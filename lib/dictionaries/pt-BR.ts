@@ -29,7 +29,7 @@ const ptBR: Dictionary = {
     subtitle:
       "Regras, horários, zonas e uma página de bloqueio do seu jeito, para cortar distrações sem entregar seus dados.",
     upcoming: {
-      badge: "Em breve",
+      badge: "Novo",
       title: "Uma só zona para bibliotecas, onde você estiver",
       description:
         "Adicione a zona “Bibliotecas” e escolha seus apps uma única vez. Mesmo em outra cidade ou outro país, o TimeBack procura no Apple Mapas as bibliotecas perto de você, sem precisar adicionar uma por uma. Quando você chega e fica, os apps são bloqueados. Quando sai, eles voltam.",

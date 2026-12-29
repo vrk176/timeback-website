@@ -29,7 +29,7 @@ const fr: Dictionary = {
     subtitle:
       "Règles, horaires, zones et écrans de blocage pour moins de distractions, sans confier vos données à qui que ce soit.",
     upcoming: {
-      badge: "Bientôt disponible",
+      badge: "Nouveau",
       title: "Une seule zone pour les bibliothèques, où que vous soyez",
       description:
         "Ajoutez la zone « Bibliothèques » et choisissez vos apps une seule fois. Dans une autre ville ou un autre pays, TimeBack trouve les bibliothèques autour de vous dans Plans d'Apple, sans que vous ayez à les ajouter une par une. Une fois que vous êtes sur place et que vous y restez, les apps se bloquent. Elles se libèrent à votre départ.",

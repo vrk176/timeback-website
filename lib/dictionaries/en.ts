@@ -27,7 +27,7 @@ const en = {
     subtitle:
       "Rules, schedules, zones and your own block screen, to cut distractions without handing over your data.",
     upcoming: {
-      badge: "Coming soon",
+      badge: "New",
       title: "One library zone, wherever you go",
       description:
         "Add the Libraries zone and choose your apps once. Wherever you travel, TimeBack looks up the libraries around you in Apple Maps, so you never set them up one by one. Once you arrive and stay, those apps are blocked. They come back when you leave.",

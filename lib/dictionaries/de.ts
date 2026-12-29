@@ -29,7 +29,7 @@ const de: Dictionary = {
     subtitle:
       "Regeln, Zeitpläne, Zonen und eigene Sperrbildschirme gegen Ablenkung. Deine Daten gibst du dafür nicht aus der Hand.",
     upcoming: {
-      badge: "Demnächst",
+      badge: "Neu",
       title: "Eine Zone für Bibliotheken, wo immer du bist",
       description:
         "Füg die Zone „Bibliotheken“ hinzu und wähl deine Apps einmal aus. Auch in einer anderen Stadt oder einem anderen Land sucht TimeBack die Bibliotheken in deiner Nähe über Apple Karten, du musst sie nicht einzeln anlegen. Bist du angekommen und bleibst, werden die Apps gesperrt. Gehst du, sind sie wieder frei.",

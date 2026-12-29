@@ -28,7 +28,7 @@ const zhHans: Dictionary = {
     titleHighlight: "屏幕时间管理",
     subtitle: "上课、上班、睡前,或者人在办公室、图书馆时,TimeBack 按你定的规则挡住让你分心的应用,不用交出个人数据。",
     upcoming: {
-      badge: "即将推出",
+      badge: "新功能",
       title: "设置一次,走到哪儿的图书馆都生效",
       description:
         "添加「图书馆」围栏,选好要拦截的应用,只需设置这一次。无论你在哪个国家、哪座城市,TimeBack 都会通过 Apple 地图找到你附近的图书馆,不用一家一家添加。到馆停留后应用被拦截,离开后自动恢复。",
